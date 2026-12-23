@@ -7,9 +7,11 @@ layout: homepage
 
 I am a first-year PhD student at the College of AI, Tsinghua University, and a member of the [MEOW Lab](https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/MEOW_LAB_Modeling_Egocentric_Omniscient_Worlds_.htm), advised by [Prof. Miao Liu](https://aptx4869lm.github.io/). I received my bachelor's degree in Information and Computing Science from Zhili College, Tsinghua University.
 
-From Summer 2025 to July 2026, I was a research intern at **ByteDance Seed**. From Winter 2024 to Summer 2025, I internd at the [THUKEG](https://keg.cs.tsinghua.edu.cn/home), advised by [Prof. Yuxiao Dong](https://keg.cs.tsinghua.edu.cn/yuxiao/), and at Zhipu AI.
+From Summer 2025 to July 2026, I was a research intern at **ByteDance Seed**. From Winter 2024 to Summer 2025, I interned at the [THUKEG](https://keg.cs.tsinghua.edu.cn/home), advised by [Prof. Yuxiao Dong](https://keg.cs.tsinghua.edu.cn/yuxiao/), and at Zhipu AI.
 
 My current research interests lie in **multimodal intelligence**, **image generation**, and **personalized AI systems**.
+
+<p class="internship-notice">I am actively seeking <strong>research internship opportunities</strong>. Feel free to reach out via <a href="mailto:yh-wu22@mails.tsinghua.edu.cn">email</a>!</p>
 
 ## News
 

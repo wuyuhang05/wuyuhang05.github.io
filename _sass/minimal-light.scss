@@ -595,3 +595,29 @@ footer {
   display:none;
   font-family: monospace;
 }
+
+.internship-notice {
+  color: #b91c1c;
+}
+
+.internship-notice strong {
+  color: inherit;
+  font-weight: 600;
+}
+
+.internship-notice a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.internship-notice a:hover {
+  color: inherit;
+  opacity: 0.8;
+}
+
+@media (prefers-color-scheme: dark) {
+  .internship-notice {
+    color: #f87171;
+  }
+}
