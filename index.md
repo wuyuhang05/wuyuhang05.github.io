@@ -15,6 +15,7 @@ My current research interests lie in **multimodal intelligence**, **image genera
 
 ## News
 
+- **[Dec. 2026]** One paper is accepted to ICLR 27!
 - **[Aug. 2026]** Two papers (1 Oral + 1 Poster) are accepted to EMNLP 26!
 - **[Jun. 2026]** [PIPBench](https://wuyuhang05.github.io/PIPBench/) is accepted to ECCV 2026!
 - **[Jul. 2025]** I will join Bytedance Seed as a research intern.
@@ -31,7 +32,7 @@ My current research interests lie in **multimodal intelligence**, **image genera
 
 ## Education
 
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin:.6rem 0;"> <div> <strong>Ph.D. Student in Artificial Intelligence</strong><br> <span style="opacity:.85;">College of AI, Tsinghua University</span> </div> <div style="text-align:right;min-width:13ch;white-space:nowrap;font-size:.95em;opacity:.85;"> 2026–Present </div> </div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin:.6rem 0;"> <div> <strong>Ph.D. Student in Computer Science</strong><br> <span style="opacity:.85;">College of AI, Tsinghua University</span> </div> <div style="text-align:right;min-width:13ch;white-space:nowrap;font-size:.95em;opacity:.85;"> 2026–Present </div> </div>
 
 <div style="display:flex;justify-content:flex-start;align-items:center;gap:.8rem;margin:.1rem 0 .8rem 0;font-size:.95em;opacity:.9;"> <span style="opacity:.5;">•</span> <span><strong>Advisor</strong>: Prof. Miao Liu</span> <span style="opacity:.5;">•</span> <span>MEOW Lab</span> </div>
 
